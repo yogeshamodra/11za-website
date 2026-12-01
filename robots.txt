@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /signup-*
+Disallow: /vastra-signup.html
+Disallow: /structure.html
+Disallow: /pabbly-api-doc.html
+
+Sitemap: https://11za.com/sitemap.xml

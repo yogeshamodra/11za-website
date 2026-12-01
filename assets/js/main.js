@@ -171,6 +171,15 @@ function paint(i) {
     .join("");
 }
 async function typeTo(text, id) {
+  const wrap = rot.parentElement;
+  wrap.classList.add("typing");
+  try {
+    await typeInner(text, id);
+  } finally {
+    if (id === runId) wrap.classList.remove("typing");
+  }
+}
+async function typeInner(text, id) {
   const curText = rot.textContent;
   for (let k = curText.length; k >= 0; k--) {
     if (id !== runId) return;

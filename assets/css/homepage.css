@@ -614,19 +614,13 @@ header.top.scrolled .nav {
   height: .88em;
   background: var(--green);
   vertical-align: -.08em;
-  margin-left: .06em
+  margin-left: .06em;
+  visibility: hidden
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .caret {
-    animation: blink 1s steps(1) infinite
-  }
-}
-
-@keyframes blink {
-  50% {
-    opacity: 0
-  }
+/* caret is visible (solid, no blinking) only while text is being typed */
+.rot.typing .caret {
+  visibility: visible
 }
 
 .hero .lede {
