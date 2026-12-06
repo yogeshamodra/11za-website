@@ -2537,10 +2537,10 @@ footer {
   right: calc(18px + env(safe-area-inset-right, 0px));
   bottom: calc(18px + env(safe-area-inset-bottom, 0px));
   z-index: 50;
-  width: 58px;
-  height: 58px;
+  width: 50px;
+  height: 50px;
   border-radius: 50%;
-  background: var(--green);
+  background: transparent;
   display: flex;
   align-items: center;
   justify-content: center;
