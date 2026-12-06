@@ -1824,9 +1824,13 @@
       pop.addEventListener('mouseleave', hide);
     });
     document.getElementById('waPopX').addEventListener('click', function () { clearTimeout(timer); pop.classList.remove('open'); });
-    // Auto-open once per visit, 1 second after the page loads
+    // Auto-open once per day, 1 second after the page loads
     window.addEventListener('load', function () {
-      try { if (sessionStorage.getItem('waPopSeen')) return; sessionStorage.setItem('waPopSeen', '1'); } catch (err) {}
+      try {
+        var today = new Date().toDateString();
+        if (localStorage.getItem('waPopDay') === today) return;
+        localStorage.setItem('waPopDay', today);
+      } catch (err) {}
       setTimeout(show, 1000);
     });
     document.addEventListener('click', function (e) {
