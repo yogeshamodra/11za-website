@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="../assets/css/solutions.css">
 <link rel="stylesheet" href="../assets/css/solution-modern.css">
 <link rel="stylesheet" href="../assets/css/solutions-day.css">
+<link rel="stylesheet" href="../assets/css/solutions-templates.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I send fee reminders and class notices to parents?","acceptedAnswer":{"@type":"Answer","text":"Yes. Broadcasts reach every opted-in contact, and you can segment by class or batch. Fee-due notices and class reminders use approved templates."}},{"@type":"Question","name":"Can the chatbot answer admission questions?","acceptedAnswer":{"@type":"Answer","text":"Yes. The bot can share fee structure, course details and demo-class timings, and pass serious enquiries to a counsellor."}},{"@type":"Question","name":"Can the bot hand over to a counsellor?","acceptedAnswer":{"@type":"Answer","text":"Yes. Chats move to the shared inbox with the full history, so the counsellor does not ask again."}},{"@type":"Question","name":"Can I share brochures, timetables and recorded lessons?","acceptedAnswer":{"@type":"Answer","text":"Yes. Share PDFs, images and videos in chat and broadcasts."}},{"@type":"Question","name":"Can several counsellors use one institute number?","acceptedAnswer":{"@type":"Answer","text":"Yes. Many team members reply from one number, with enquiries assigned to a person so none are missed."}}]}</script>
 </head>
 <body>
@@ -129,13 +130,27 @@
   </div>
 </section>
 
-<section class="re-sec">
+<section class="mt-sec">
   <div class="container wrap">
-    <div class="re-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
-    <div class="re-tpls">
-      <article class="re-tpl re-r"><span class="tag">Demo class reminder</span><div class="bub">Hi <em>{{1}}</em>, your demo class for <em>{{2}}</em> is on <em>{{3}}</em> at <em>{{4}}</em>. See you there!</div></article>
-      <article class="re-tpl re-r"><span class="tag">Fee reminder</span><div class="bub">Dear parent, the fee for <em>{{1}}</em> is due on <em>{{2}}</em>. Pay here: <em>{{3}}</em></div></article>
+    <div class="mt-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
+    <div class="mt-grid">
+      <article class="mt-card">
+        <div class="mt-panel mint"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#E3F4EC"/><rect x="70" y="10" width="150" height="64" rx="6" fill="#0F5D4A" stroke="#C69C6D" stroke-width="5"/><path d="M86 30h54M86 44h38M86 58h46" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".85"/><text x="176" y="52" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#BFF3D9" text-anchor="middle">A+</text><rect x="60" y="76" width="170" height="6" rx="3" fill="#C69C6D"/><circle cx="246" cy="26" r="15" fill="#fff" stroke="#09AF72" stroke-width="3"/><path d="M246 17v9l6 4" fill="none" stroke="#0D163F" stroke-width="2.4" stroke-linecap="round"/></svg><p>Hi <em>{{1}}</em>, your demo class for <em>{{2}}</em> is on <em>{{3}}</em> at <em>{{4}}</em>. See you there!</p></div><div class="mt-btns"><span>Confirm</span><span>Reschedule</span></div></div></div>
+        <h3>Demo class reminder</h3>
+        <p class="d">Reduce no-shows for demo classes.</p>
+      </article>
+      <article class="mt-card">
+        <div class="mt-panel blue"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#E7EEFF"/><rect x="96" y="12" width="96" height="72" rx="8" fill="#fff"/><rect x="96" y="12" width="96" height="20" rx="8" fill="#2F6BFF"/><rect x="96" y="24" width="96" height="8" fill="#2F6BFF"/><g fill="#C9D6F5"><rect x="106" y="42" width="14" height="10" rx="2"/><rect x="127" y="42" width="14" height="10" rx="2"/><rect x="148" y="42" width="14" height="10" rx="2"/><rect x="106" y="60" width="14" height="10" rx="2"/><rect x="148" y="60" width="14" height="10" rx="2"/></g><rect x="127" y="60" width="14" height="10" rx="2" fill="#09AF72"/><circle cx="212" cy="58" r="20" fill="#FFB020"/><circle cx="212" cy="58" r="14" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/><text x="212" y="65" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">&#8377;</text></svg><p>Dear parent, the fee for <em>{{1}}</em> is due on <em>{{2}}</em>. Tap below to pay.</p></div><div class="mt-btns"><span>Pay fee</span></div></div></div>
+        <h3>Fee reminder</h3>
+        <p class="d">Remind parents before the fee due date.</p>
+      </article>
+      <article class="mt-card">
+        <div class="mt-panel cream"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#FFF6DA"/><polygon points="150,14 218,40 150,64 82,40" fill="#0D163F"/><path d="M116 52v16c0 8 68 8 68 0V52l-34 12z" fill="#1F2A6B"/><path d="M212 43v22" stroke="#FFB020" stroke-width="3" stroke-linecap="round"/><circle cx="212" cy="69" r="5" fill="#FFB020"/><rect x="226" y="10" width="52" height="20" rx="10" fill="#09AF72"/><text x="252" y="24" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">OPEN</text></svg><p>Hi <em>{{1}}</em>, admissions for <em>{{2}}</em> are now open. Tap below to book a free counselling call.</p></div><div class="mt-btns"><span>Book a call</span></div></div></div>
+        <h3>Admissions open</h3>
+        <p class="d">Announce new batches to past enquiries in one broadcast.</p>
+      </article>
     </div>
+    <p class="mt-note">Sample messages for illustration.</p>
   </div>
 </section>
 

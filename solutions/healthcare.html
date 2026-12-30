@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="../assets/css/solutions.css">
 <link rel="stylesheet" href="../assets/css/solution-modern.css">
 <link rel="stylesheet" href="../assets/css/solutions-day.css">
+<link rel="stylesheet" href="../assets/css/solutions-templates.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can patients book appointments without calling?","acceptedAnswer":{"@type":"Answer","text":"Yes. The appointment bot takes booking requests in chat and passes them to your team."}},{"@type":"Question","name":"Can I send appointment and follow-up reminders?","acceptedAnswer":{"@type":"Answer","text":"Yes. Reminders and check-up follow-ups go out as approved template messages to patients who have opted in."}},{"@type":"Question","name":"Is patient information kept private?","acceptedAnswer":{"@type":"Answer","text":"Messages run on the official WhatsApp Business API. Ask our team how to set up consent and access for your clinic."}},{"@type":"Question","name":"Can reception and doctors share one number?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your team replies from a shared inbox, and chats can be assigned to the right person."}},{"@type":"Question","name":"Can patients send reports or prescriptions on chat?","acceptedAnswer":{"@type":"Answer","text":"Yes. Patients can share photos and PDFs in chat, and your team sees them in the inbox."}}]}</script>
 </head>
 <body>
@@ -128,13 +129,27 @@
   </div>
 </section>
 
-<section class="re-sec">
+<section class="mt-sec">
   <div class="container wrap">
-    <div class="re-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
-    <div class="re-tpls">
-      <article class="re-tpl re-r"><span class="tag">Appointment reminder</span><div class="bub">Hi <em>{{1}}</em>, your appointment with <em>{{2}}</em> is on <em>{{3}}</em> at <em>{{4}}</em>. Tap to confirm or reschedule.</div><div class="btns"><span>Confirm</span><span>Reschedule</span></div></article>
-      <article class="re-tpl re-r"><span class="tag">Follow-up</span><div class="bub">Hi <em>{{1}}</em>, it has been a week since your visit. How are you feeling? Reply to talk to our team.</div></article>
+    <div class="mt-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
+    <div class="mt-grid">
+      <article class="mt-card">
+        <div class="mt-panel mint"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#E3F4EC"/><rect x="102" y="10" width="96" height="74" rx="8" fill="#fff"/><rect x="102" y="10" width="96" height="20" rx="8" fill="#09AF72"/><rect x="102" y="22" width="96" height="8" fill="#09AF72"/><rect x="122" y="5" width="6" height="14" rx="3" fill="#0D163F"/><rect x="172" y="5" width="6" height="14" rx="3" fill="#0D163F"/><circle cx="150" cy="58" r="17" fill="#FDE8E8"/><rect x="146" y="47" width="8" height="22" rx="2" fill="#EF4444"/><rect x="139" y="54" width="22" height="8" rx="2" fill="#EF4444"/></svg><p>Hi <em>{{1}}</em>, your appointment with <em>{{2}}</em> is on <em>{{3}}</em> at <em>{{4}}</em>. Tap to confirm or reschedule.</p></div><div class="mt-btns"><span>Confirm</span><span>Reschedule</span></div></div></div>
+        <h3>Appointment reminder</h3>
+        <p class="d">Cut no-shows with a one-tap confirm or reschedule.</p>
+      </article>
+      <article class="mt-card">
+        <div class="mt-panel blue"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#E7EEFF"/><rect x="70" y="14" width="160" height="64" rx="10" fill="#fff"/><path d="M82 48h30l8-16 12 32 10-24 8 8h60" fill="none" stroke="#EF4444" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="214" cy="26" r="7" fill="#EF4444" opacity=".15"/><path d="M214 31l-5-5a3 3 0 0 1 5-3 3 3 0 0 1 5 3z" fill="#EF4444"/></svg><p>Hi <em>{{1}}</em>, it has been a week since your visit. How are you feeling? Tap below to talk to our team.</p></div><div class="mt-btns"><span>Talk to team</span></div></div></div>
+        <h3>Follow-up</h3>
+        <p class="d">Check in with patients after their visit.</p>
+      </article>
+      <article class="mt-card">
+        <div class="mt-panel cream"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#FFF6DA"/><rect x="106" y="12" width="88" height="74" rx="8" fill="#fff" stroke="#E9D9A0" stroke-width="3"/><rect x="128" y="6" width="44" height="14" rx="5" fill="#09AF72"/><g fill="none" stroke="#09AF72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M118 36l4 4 7-8"/><path d="M118 54l4 4 7-8"/></g><path d="M138 37h44M138 55h34" stroke="#C9D6D0" stroke-width="4" stroke-linecap="round"/><path d="M118 72h64" stroke="#E5ECE8" stroke-width="4" stroke-linecap="round"/></svg><p>Hi <em>{{1}}</em>, your <em>{{2}}</em> check-up is due on <em>{{3}}</em>. Tap below to book your slot.</p></div><div class="mt-btns"><span>Book slot</span></div></div></div>
+        <h3>Check-up due</h3>
+        <p class="d">Remind patients when a routine check-up is due.</p>
+      </article>
     </div>
+    <p class="mt-note">Sample messages for illustration.</p>
   </div>
 </section>
 

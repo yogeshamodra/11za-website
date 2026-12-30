@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="../assets/css/solutions.css">
 <link rel="stylesheet" href="../assets/css/solution-modern.css">
 <link rel="stylesheet" href="../assets/css/solutions-day.css">
+<link rel="stylesheet" href="../assets/css/solutions-templates.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can WhatsApp confirm COD orders automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes. A confirmation message goes to the customer after they order, and unconfirmed COD orders are flagged for your team. See the Shopify & WooCommerce page for how orders connect."}},{"@type":"Question","name":"Can I recover abandoned carts on WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"Yes. With a store integration, cart-recovery messages can be sent to customers who left without buying, using Meta-approved templates."}},{"@type":"Question","name":"Can customers track their order on WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"Yes. Order, shipping and delivery updates can be sent as template messages. Our team will confirm the setup for your store and courier."}},{"@type":"Question","name":"Can I send offers without annoying customers?","acceptedAnswer":{"@type":"Answer","text":"Broadcasts go only to opted-in contacts, and you can segment by past orders or interest so offers stay relevant."}},{"@type":"Question","name":"Who pays for the WhatsApp messages?","acceptedAnswer":{"@type":"Answer","text":"Meta charges for messages separately, at cost. The 11za plan covers the platform itself."}}]}</script>
 </head>
 <body>
@@ -128,13 +129,27 @@
   </div>
 </section>
 
-<section class="re-sec">
+<section class="mt-sec">
   <div class="container wrap">
-    <div class="re-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
-    <div class="re-tpls">
-      <article class="re-tpl re-r"><span class="tag">COD confirmation</span><div class="bub">Hi <em>{{1}}</em>, please confirm your COD order #<em>{{2}}</em> of ₹<em>{{3}}</em>. Reply Yes to confirm.</div><div class="btns"><span>Confirm</span><span>Reschedule</span></div></article>
-      <article class="re-tpl re-r"><span class="tag">Order shipped</span><div class="bub">Hi <em>{{1}}</em>, your order #<em>{{2}}</em> has shipped. Track it here: <em>{{3}}</em></div></article>
+    <div class="mt-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
+    <div class="mt-grid">
+      <article class="mt-card">
+        <div class="mt-panel mint"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#E3F4EC"/><rect x="102" y="26" width="96" height="14" rx="3" fill="#E8B86D"/><rect x="108" y="40" width="84" height="46" fill="#D9A55B"/><rect x="144" y="26" width="12" height="60" fill="#B9803A"/><rect x="160" y="52" width="26" height="22" rx="3" fill="#fff"/><text x="173" y="68" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0D163F" text-anchor="middle">&#8377;</text><circle cx="214" cy="26" r="14" fill="#09AF72"/><path d="M208 26l4 4 8-9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><p>Hi <em>{{1}}</em>, please confirm your COD order #<em>{{2}}</em> of &#8377;<em>{{3}}</em>. Tap below to confirm or cancel.</p></div><div class="mt-btns"><span>Confirm</span><span>Cancel</span></div></div></div>
+        <h3>COD confirmation</h3>
+        <p class="d">Confirm cash-on-delivery orders before they ship.</p>
+      </article>
+      <article class="mt-card">
+        <div class="mt-panel blue"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#E7EEFF"/><g stroke="#9FB6F5" stroke-width="3" stroke-linecap="round"><path d="M52 40h26M42 52h36M58 64h20"/></g><rect x="86" y="24" width="76" height="44" rx="5" fill="#fff"/><path d="M162 38h22l14 16v14h-36z" fill="#2F6BFF"/><path d="M168 43h13l9 11h-22z" fill="#DCE6FF"/><rect x="96" y="34" width="28" height="8" rx="2" fill="#C9D6F5"/><circle cx="114" cy="70" r="10" fill="#0D163F"/><circle cx="114" cy="70" r="4" fill="#fff"/><circle cx="182" cy="70" r="10" fill="#0D163F"/><circle cx="182" cy="70" r="4" fill="#fff"/></svg><p>Hi <em>{{1}}</em>, your order #<em>{{2}}</em> has shipped. Track it here: <em>{{3}}</em></p></div><div class="mt-btns"><span>Track order</span></div></div></div>
+        <h3>Order shipped</h3>
+        <p class="d">Keep customers updated with a tracking link.</p>
+      </article>
+      <article class="mt-card">
+        <div class="mt-panel cream"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#FFF6DA"/><path d="M92 20h20l10 40h60l12-30H118" fill="#fff" stroke="#09AF72" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="128" y="34" width="14" height="18" rx="2" fill="#FFB020"/><rect x="146" y="30" width="14" height="22" rx="2" fill="#EF4444"/><rect x="164" y="38" width="14" height="14" rx="2" fill="#2F6BFF"/><circle cx="132" cy="72" r="7" fill="#0D163F"/><circle cx="176" cy="72" r="7" fill="#0D163F"/><circle cx="196" cy="22" r="11" fill="#EF4444"/><text x="196" y="27" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">2</text></svg><p>Hi <em>{{1}}</em>, you left items in your cart. Complete your order today and get <em>{{2}}</em>.</p></div><div class="mt-btns"><span>Complete order</span></div></div></div>
+        <h3>Cart reminder</h3>
+        <p class="d">Bring back shoppers who left items behind.</p>
+      </article>
     </div>
+    <p class="mt-note">Sample messages for illustration.</p>
   </div>
 </section>
 

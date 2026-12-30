@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="../assets/css/solutions.css">
 <link rel="stylesheet" href="../assets/css/solution-modern.css">
 <link rel="stylesheet" href="../assets/css/solutions-day.css">
+<link rel="stylesheet" href="../assets/css/solutions-templates.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I share PDFs and photos of packages?","acceptedAnswer":{"@type":"Answer","text":"Yes. Send PDFs, images and videos in chat."}},{"@type":"Question","name":"Can I send itineraries and quotes?","acceptedAnswer":{"@type":"Answer","text":"Yes. Itineraries and quotes can be shared as PDFs in chat, and your team can follow up from the shared inbox."}},{"@type":"Question","name":"Can I send payment links?","acceptedAnswer":{"@type":"Answer","text":"Yes. Share payment links in chat, including through Razorpay."}},{"@type":"Question","name":"Can I send departure and pick-up reminders?","acceptedAnswer":{"@type":"Answer","text":"Yes. Reminders and pick-up details go to travellers as approved template messages."}},{"@type":"Question","name":"Can several agents handle custom requests on one number?","acceptedAnswer":{"@type":"Answer","text":"Yes. Team members reply from the shared inbox, and the bot answers common questions first."}}]}</script>
 </head>
 <body>
@@ -128,13 +129,27 @@
   </div>
 </section>
 
-<section class="re-sec">
+<section class="mt-sec">
   <div class="container wrap">
-    <div class="re-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
-    <div class="re-tpls">
-      <article class="re-tpl re-r"><span class="tag">Itinerary share</span><div class="bub">Hi <em>{{1}}</em>, here is your <em>{{2}}</em> itinerary and price. Reply to confirm your dates.</div><div class="btns"><span>Confirm</span><span>Reschedule</span></div></article>
-      <article class="re-tpl re-r"><span class="tag">Departure reminder</span><div class="bub">Hi <em>{{1}}</em>, your trip starts tomorrow. Pick-up: <em>{{2}}</em> at <em>{{3}}</em>. Have a great journey!</div></article>
+    <div class="mt-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
+    <div class="mt-grid">
+      <article class="mt-card">
+        <div class="mt-panel mint"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#E3F4EC"/><rect x="78" y="22" width="48" height="58" fill="#B7E3CF"/><rect x="126" y="22" width="48" height="58" fill="#D4F0E2"/><rect x="174" y="22" width="48" height="58" fill="#B7E3CF"/><path d="M96 66c20-6 28-30 54-14s30-4 54-12" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/><path d="M204 8c-10 0-17 7-17 16 0 12 17 26 17 26s17-14 17-26c0-9-7-16-17-16z" fill="#EF4444"/><circle cx="204" cy="24" r="6" fill="#fff"/></svg><p>Hi <em>{{1}}</em>, here is your <em>{{2}}</em> itinerary and price. Tap below to confirm your dates.</p></div><div class="mt-btns"><span>Confirm</span><span>Change dates</span></div></div></div>
+        <h3>Itinerary share</h3>
+        <p class="d">Send the itinerary and price in one message.</p>
+      </article>
+      <article class="mt-card">
+        <div class="mt-panel blue"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#E7EEFF"/><ellipse cx="86" cy="64" rx="22" ry="8" fill="#fff"/><ellipse cx="108" cy="58" rx="16" ry="8" fill="#fff"/><ellipse cx="222" cy="30" rx="20" ry="7" fill="#fff"/><path d="M96 54l26-8 62-30c8-4 16 2 10 8l-30 24 4 24-8 4-14-24-26 12-4-8 14-10z" fill="#2F6BFF" transform="translate(30 6) scale(.9)"/></svg><p>Hi <em>{{1}}</em>, your trip starts tomorrow. Pick-up: <em>{{2}}</em> at <em>{{3}}</em>. Have a great journey!</p></div><div class="mt-btns"><span>View trip details</span></div></div></div>
+        <h3>Departure reminder</h3>
+        <p class="d">Send pick-up details the day before.</p>
+      </article>
+      <article class="mt-card">
+        <div class="mt-panel cream"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#FFF6DA"/><rect x="92" y="14" width="116" height="68" rx="10" fill="#09AF72"/><rect x="92" y="30" width="116" height="12" fill="#067A50"/><rect x="104" y="52" width="26" height="20" rx="4" fill="#FFD76B"/><path d="M142 58h50M142 68h30" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/><circle cx="210" cy="24" r="14" fill="#fff"/><path d="M204 24l4 4 8-9" fill="none" stroke="#09AF72" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><p>Hi <em>{{1}}</em>, the balance of &#8377;<em>{{2}}</em> for your <em>{{3}}</em> trip is due on <em>{{4}}</em>. Tap below to pay.</p></div><div class="mt-btns"><span>Pay now</span></div></div></div>
+        <h3>Payment reminder</h3>
+        <p class="d">Remind travellers about the balance payment.</p>
+      </article>
     </div>
+    <p class="mt-note">Sample messages for illustration.</p>
   </div>
 </section>
 

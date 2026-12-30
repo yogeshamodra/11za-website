@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="../assets/css/solutions.css">
 <link rel="stylesheet" href="../assets/css/solution-modern.css">
 <link rel="stylesheet" href="../assets/css/solutions-day.css">
+<link rel="stylesheet" href="../assets/css/solutions-templates.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can guests order food on WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"Yes. Order and booking flows can be built in the chatbot. Book a demo to see an example for restaurants."}},{"@type":"Question","name":"Can guests book a table in chat?","acceptedAnswer":{"@type":"Answer","text":"Yes. The bot takes booking requests and your team confirms them from the inbox. Reminders can go out before the booking."}},{"@type":"Question","name":"Can the bot share my menu?","acceptedAnswer":{"@type":"Answer","text":"Yes. The bot can send the menu as images or a PDF, plus timings and location."}},{"@type":"Question","name":"Can I send offers to past guests?","acceptedAnswer":{"@type":"Answer","text":"Yes. Broadcasts reach opted-in contacts with approved message templates."}},{"@type":"Question","name":"Can I ask guests for feedback after a visit?","acceptedAnswer":{"@type":"Answer","text":"Yes. A thank-you and feedback message can go to guests after their visit. Replies land in your inbox."}}]}</script>
 </head>
 <body>
@@ -128,13 +129,27 @@
   </div>
 </section>
 
-<section class="re-sec">
+<section class="mt-sec">
   <div class="container wrap">
-    <div class="re-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
-    <div class="re-tpls">
-      <article class="re-tpl re-r"><span class="tag">Booking confirmation</span><div class="bub">Hi <em>{{1}}</em>, your table for <em>{{2}}</em> is booked on <em>{{3}}</em> at <em>{{4}}</em>. See you soon!</div></article>
-      <article class="re-tpl re-r"><span class="tag">Weekend offer</span><div class="bub">Hi <em>{{1}}</em>, this weekend enjoy <em>{{2}}</em> at <em>{{3}}</em>. Reply to book your table.</div></article>
+    <div class="mt-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
+    <div class="mt-grid">
+      <article class="mt-card">
+        <div class="mt-panel mint"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#E3F4EC"/><circle cx="150" cy="46" r="30" fill="#fff" stroke="#BFE5D4" stroke-width="3"/><circle cx="150" cy="46" r="19" fill="#E3F4EC" stroke="#BFE5D4" stroke-width="2"/><path d="M100 22v18c0 5 8 5 8 0V22M104 40v30" fill="none" stroke="#9CB8AC" stroke-width="3" stroke-linecap="round"/><path d="M198 22c-8 6-8 22 0 26v22" fill="none" stroke="#9CB8AC" stroke-width="3" stroke-linecap="round"/><circle cx="150" cy="46" r="8" fill="#09AF72"/></svg><p>Hi <em>{{1}}</em>, your table for <em>{{2}}</em> is booked on <em>{{3}}</em> at <em>{{4}}</em>. See you soon!</p></div><div class="mt-btns"><span>Confirm</span><span>Change</span></div></div></div>
+        <h3>Booking confirmation</h3>
+        <p class="d">Confirm table bookings instantly.</p>
+      </article>
+      <article class="mt-card">
+        <div class="mt-panel blue"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#E7EEFF"/><polygon points="150,6 163,20 182,14 186,34 206,38 196,54 208,70 188,74 182,92 164,84 150,96 136,84 118,92 112,74 92,70 104,54 94,38 114,34 118,14 137,20" fill="#FF8A3D" transform="translate(0 -4) scale(1 .95)"/><text x="150" y="53" font-family="Arial,sans-serif" font-size="17" font-weight="800" fill="#fff" text-anchor="middle">OFFER</text></svg><p>Hi <em>{{1}}</em>, this weekend enjoy <em>{{2}}</em> at <em>{{3}}</em>. Tap below to book your table.</p></div><div class="mt-btns"><span>Book a table</span></div></div></div>
+        <h3>Weekend offer</h3>
+        <p class="d">Fill tables on slow days with a timely offer.</p>
+      </article>
+      <article class="mt-card">
+        <div class="mt-panel cream"><div class="mt-msg"><div class="mt-bub"><svg class="mt-media" viewBox="0 0 300 92" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="92" fill="#FFF6DA"/><polygon points="80.0,31.0 84.0,40.5 94.3,41.4 86.4,48.1 88.8,58.1 80.0,52.8 71.2,58.1 73.6,48.1 65.7,41.4 76.0,40.5" fill="#FFB020"/><polygon points="115.0,31.0 119.0,40.5 129.3,41.4 121.4,48.1 123.8,58.1 115.0,52.8 106.2,58.1 108.6,48.1 100.7,41.4 111.0,40.5" fill="#FFB020"/><polygon points="150.0,31.0 154.0,40.5 164.3,41.4 156.4,48.1 158.8,58.1 150.0,52.8 141.2,58.1 143.6,48.1 135.7,41.4 146.0,40.5" fill="#FFB020"/><polygon points="185.0,31.0 189.0,40.5 199.3,41.4 191.4,48.1 193.8,58.1 185.0,52.8 176.2,58.1 178.6,48.1 170.7,41.4 181.0,40.5" fill="#FFB020"/><polygon points="220.0,31.0 224.0,40.5 234.3,41.4 226.4,48.1 228.8,58.1 220.0,52.8 211.2,58.1 213.6,48.1 205.7,41.4 216.0,40.5" fill="#D6D2BC"/></svg><p>Thanks for dining with us, <em>{{1}}</em>! How was your experience at <em>{{2}}</em>?</p></div><div class="mt-btns"><span>Loved it</span><span>Could be better</span></div></div></div>
+        <h3>Feedback request</h3>
+        <p class="d">Ask guests how their visit went.</p>
+      </article>
     </div>
+    <p class="mt-note">Sample messages for illustration.</p>
   </div>
 </section>
 
